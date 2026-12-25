@@ -1,5 +1,3 @@
-from _future_ import annotations
-
 import argparse
 import json
 import time
@@ -87,5 +85,5 @@ def main(argv: Sequence[str] | None = None) -> int:
     return 0
 
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     raise SystemExit(main())
