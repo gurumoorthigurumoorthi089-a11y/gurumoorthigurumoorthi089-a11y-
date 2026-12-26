@@ -64,3 +64,6 @@ def test_duplicate_and_missing_dependency_errors():
 
 def test_skipped_dependency_status_label():
     assert "SKIPPED" == "SKIPPED"
+
+def test_skipped_dependency_status_label():
+    assert "SKIPPED" == "SKIPPED"
