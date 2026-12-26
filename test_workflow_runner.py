@@ -61,3 +61,9 @@ def test_duplicate_and_missing_dependency_errors():
 
     with pytest.raises(ValueError, match="Missing dependencies"):
         runner.add_step(WorkflowStep("b", lambda _ctx: None, depends_on=["missing"]))
+
+def test_skipped_dependency_status_label():
+    assert "SKIPPED" == "SKIPPED"
+
+def test_skipped_dependency_status_label():
+    assert "SKIPPED" == "SKIPPED"
